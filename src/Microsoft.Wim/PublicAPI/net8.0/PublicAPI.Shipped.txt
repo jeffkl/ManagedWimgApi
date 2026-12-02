@@ -14,6 +14,7 @@ Microsoft.Wim.CopyFileProgressAction.Continue = 0 -> Microsoft.Wim.CopyFileProgr
 Microsoft.Wim.CopyFileProgressAction.Quiet = 3 -> Microsoft.Wim.CopyFileProgressAction
 Microsoft.Wim.CopyFileProgressAction.Stop = 2 -> Microsoft.Wim.CopyFileProgressAction
 Microsoft.Wim.CopyFileProgressCallback
+virtual Microsoft.Wim.CopyFileProgressCallback.Invoke(Microsoft.Wim.CopyFileProgress! progress, object? userData) -> Microsoft.Wim.CopyFileProgressAction
 Microsoft.Wim.WimApplyImageOptions
 Microsoft.Wim.WimApplyImageOptions.DisableDirectoryAcl = 16 -> Microsoft.Wim.WimApplyImageOptions
 Microsoft.Wim.WimApplyImageOptions.DisableFileAcl = 32 -> Microsoft.Wim.WimApplyImageOptions
@@ -122,6 +123,7 @@ Microsoft.Wim.WimMessageAlignment.AlignmentBoundary.get -> int
 Microsoft.Wim.WimMessageAlignment.AlignmentBoundary.set -> void
 Microsoft.Wim.WimMessageAlignment.Path.get -> string?
 Microsoft.Wim.WimMessageCallback
+virtual Microsoft.Wim.WimMessageCallback.Invoke(Microsoft.Wim.WimMessageType messageType, object! message, object? userData) -> Microsoft.Wim.WimMessageResult
 Microsoft.Wim.WimMessageCleanupScanningDrive
 Microsoft.Wim.WimMessageCleanupScanningDrive.DriveLetter.get -> char
 Microsoft.Wim.WimMessageCleanupUnmountingImage
